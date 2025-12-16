@@ -116,7 +116,7 @@ export default function HomePage() {
                         <span className="logo-text">CreatorLab</span>
                     </div>
                     <a href="https://aiorra.com" className="back-btn" target="_blank" rel="noopener noreferrer">
-                        ← Back to Aiorra
+                        ← Back
                     </a>
                 </div>
             </header>
