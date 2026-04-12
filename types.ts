@@ -31,6 +31,13 @@ export enum FabricType {
   SILK = 'Silk Blend'
 }
 
+export enum DesignPlacement {
+  FULL = 'Full Print',
+  CENTER_CHEST = 'Center Chest',
+  LEFT_CHEST = 'Left Chest',
+  LARGE_FRONT = 'Large Front',
+}
+
 export interface DesignState {
   theme: Theme;
   prompt: string;
@@ -42,6 +49,7 @@ export interface DesignState {
   sleeveLength: SleeveLength;
   fabric: FabricType;
   quantity: number;
+  designPlacement: DesignPlacement;
 }
 
 export const DEFAULT_SHIRT_COLOR = '#1e293b'; // Slate 800
